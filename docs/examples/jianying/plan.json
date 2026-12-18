@@ -1,0 +1,29 @@
+{
+  "name": "剪映专业版 · 时间线剪辑 v1",
+  "os": "win",
+  "model": "D200X",
+  "badge": "JY",
+  "pages": [{
+    "name": "剪辑",
+    "controls": [
+      ["0_0","撤销","UNDO","Ctrl+Z"],
+      ["1_0","重做","REDO","Ctrl+Shift+Z"],
+      ["2_0","复制","COPY","Ctrl+C"],
+      ["3_0","粘贴","PSTE","Ctrl+V"],
+      ["4_0","导入","IMP","Ctrl+I"],
+      ["0_1","选择","SEL","V"],
+      ["1_1","分割工具","TOOL","C"],
+      ["2_1","分割","CUT","Ctrl+K"],
+      ["3_1","全部分割","ALL","Ctrl+Shift+K"],
+      ["4_1","全屏","FULL","Ctrl+F"],
+      ["0_2","入点","IN","I"],
+      ["1_2","出点","OUT","O"],
+      ["2_2","取消选区","CLR","Alt+X"],
+      ["0_3","片头","HOME","Home"],
+      ["1_3","片尾","END","End"],
+      ["2_3","逐帧","FRM",{"rotate_left":"左方向","rotate_right":"右方向","press":"空格"}],
+      ["3_3","切点","JUMP",{"rotate_left":"上方向","rotate_right":"下方向","press":"M"}],
+      ["4_3","缩放","ZOOM",{"rotate_left":"-","rotate_right":"=","press":"Shift+Z"}]
+    ]
+  }]
+}

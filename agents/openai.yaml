@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ulanzi Studio 预设助手"
+  short_description: "为指定软件和设备生成预设，导入试用并准备八语社区文案与横幅"
+  default_prompt: "使用 $ulanzi-profile-skill 为我的软件和 Ulanzi 设备配置预设并导入试用。"

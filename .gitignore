@@ -1,0 +1,10 @@
+.qa/
+__pycache__/
+output/
+*.ulanziDeckProfile
+*.ulanziProfile/
+*.pyc
+.venv/
+/docs/images/notepad_d200x_banner_*.png
+/assets/devices/Vibe Key_AU05_I018.jpg
+/references/example.json

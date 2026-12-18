@@ -1,0 +1,62 @@
+{
+  "locales": {
+    "zh_CN": [
+      "剪映专业版 For D200X",
+      "转动旋钮逐帧找准切点，按键分割片段。",
+      "剪口播时想剪掉一句话前的停顿，却总差一两帧？把时间线交给左手，右手就能留在鼠标上选素材。\n\n这套单页预设把 15 个按键和 3 个旋钮排在一起，共有 24 项操作。剪短视频、访谈或教程时，可以这样用：\n\n1. 转动左旋钮逐帧定位，按下播放或暂停。找到切点后，按第二排中间的「分割」键切开选中片段。\n2. 转动中旋钮跳到上一个或下一个切点，按下添加标记，方便稍后回看。\n3. 转动右旋钮缩放时间线，按下恢复全局视图。还可以用按键设置入点、出点，或跳到片头、片尾。\n\n已在 Windows 版剪映专业版 11.4.1 上实测。请在 Ulanzi Studio 中为 D200X 导入并切换到此预设，再点击剪映时间线。按键为中文标签，采用剪映默认快捷键。若使用自定义键位，请先核对映射。"
+    ],
+    "zh_HK": [
+      "剪映專業版 For D200X",
+      "轉動旋鈕逐格定位，按鍵分割片段。",
+      "剪輯訪談時，想剪走說話前的一小段停頓，卻總是差一兩格？用左手控制時間軸，右手就能留在滑鼠上選取素材。\n\n這套預設把 15 個按鍵和 3 個旋鈕放在同一頁，提供 24 項操作，適合剪輯短片、訪談和教學影片。\n\n1. 轉動左旋鈕逐格定位，按下即可播放或暫停。找到剪接點後，按第二排中間的「分割」鍵，切開所選片段。\n2. 轉動中間旋鈕跳到上一個或下一個剪接點，按下加入標記，方便稍後重看。\n3. 轉動右旋鈕縮放時間軸，按下即可顯示整條時間軸。另有按鍵設定入點、出點，或跳到片頭、片尾。\n\n已在 Windows 版剪映專業版 11.4.1 上測試。請在 Ulanzi Studio 為 D200X 匯入並選用此預設，再按一下剪映時間軸。按鍵採用簡體中文標籤和剪映預設快捷鍵。如已自訂快捷鍵，請先核對設定。"
+    ],
+    "en_US": [
+      "Jianying Pro For D200X",
+      "Dial in the exact frame and split the clip with one key.",
+      "Trying to trim a pause from an interview without losing the first syllable? Keep one hand on the mouse to select clips and use the other to find the exact frame.\n\nThis single-page profile puts 24 actions on 15 keys and three dials. Try this sequence when editing interviews, tutorials or short videos.\n\n1. Turn the left dial to move one frame at a time. Press it to play or pause. When you find the frame, press CUT in the middle of the second row to split the selected clip.\n2. Turn the center dial to jump to the previous or next edit. Press it to add a marker for later review.\n3. Turn the right dial to zoom the timeline in or out. Press it to fit the whole timeline in view. Dedicated keys also set In and Out points or jump to the start and end.\n\nTested with Jianying Pro 11.4.1 for Windows. Import and select the profile for D200X in Ulanzi Studio, then click the timeline in Jianying Pro. The keys have Simplified Chinese labels and use the default shortcuts. Check your bindings if you use a custom keyboard layout."
+    ],
+    "ja_JP": [
+      "剪映プロ版 For D200X",
+      "ダイヤルでコマ送りし、キーひとつでクリップを分割。",
+      "インタビューで話し始める直前の間を、あと数フレームだけ詰めたいときはありませんか。右手でマウスを操作してクリップを選びながら、左手でカット位置を調整できます。\n\n15 個のキーと 3 個のダイヤルに 24 通りの操作をまとめた、1 ページのプロファイルです。ショート動画やインタビュー、解説動画の編集に向いています。\n\n1. 左のダイヤルを回すと 1 フレームずつ移動し、押すと再生と一時停止を切り替えます。位置が決まったら、上から 2 段目中央の CUT キーで選択中のクリップを分割します。\n2. 中央のダイヤルを回すと前後の編集点に移動し、押すとマーカーを追加できます。\n3. 右のダイヤルを回すとタイムラインを拡大・縮小し、押すと全体を表示します。イン点・アウト点の設定や先頭・末尾への移動にも専用キーがあります。\n\nWindows 版の剪映专业版（Jianying Pro）11.4.1 で動作確認済みです。Ulanzi Studio で D200X にプロファイルを読み込んで選択し、剪映のタイムラインをクリックしてください。キーの表示は簡体字中国語で、標準のショートカットを使用します。変更している場合は割り当てをご確認ください。"
+    ],
+    "de_DE": [
+      "Jianying Pro For D200X",
+      "Bildgenau zum Schnittpunkt drehen und den Clip per Tastendruck teilen.",
+      "Sie möchten eine Sprechpause kürzen, ohne die erste Silbe abzuschneiden? Wählen Sie den Clip mit der Maus aus und suchen Sie mit der anderen Hand das passende Einzelbild.\n\nDas Profil bündelt 24 Funktionen auf einer Seite mit 15 Tasten und drei Drehreglern. So schneiden Sie Interviews, Tutorials und Kurzvideos:\n\n1. Drehen Sie den linken Regler, um Bild für Bild vor- oder zurückzugehen. Drücken Sie ihn für Wiedergabe oder Pause. Mit CUT in der Mitte der zweiten Reihe teilen Sie den ausgewählten Clip an der gewünschten Stelle.\n2. Mit dem mittleren Regler springen Sie zum vorherigen oder nächsten Schnitt. Drücken Sie ihn, um eine Stelle für die spätere Prüfung zu markieren.\n3. Mit dem rechten Regler zoomen Sie in die Zeitleiste hinein oder heraus. Ein Druck zeigt die gesamte Zeitleiste. Eigene Tasten setzen In- und Out-Punkte oder springen zum Anfang und Ende.\n\nGetestet mit Jianying Pro 11.4.1 für Windows. Importieren und wählen Sie das Profil für D200X in Ulanzi Studio aus. Klicken Sie anschließend in Jianying Pro auf die Zeitleiste. Die Tasten sind auf vereinfachtem Chinesisch beschriftet. Prüfen Sie die Zuordnung, falls Sie die Standardkürzel geändert haben."
+    ],
+    "pt_PT": [
+      "Jianying Pro For D200X",
+      "Encontre o fotograma certo com o seletor e divida o clipe com uma tecla.",
+      "Quer encurtar uma pausa numa entrevista sem cortar a primeira sílaba? Selecione o clipe com o rato e use a outra mão para encontrar o fotograma exato.\n\nEste perfil reúne 24 ações numa única página, com 15 teclas e três seletores rotativos. Experimente esta sequência ao editar vídeos curtos, entrevistas ou tutoriais.\n\n1. Rode o seletor esquerdo para avançar ou recuar um fotograma de cada vez. Prima para reproduzir ou colocar em pausa. Use a tecla CUT, ao centro da segunda fila, para dividir o clipe selecionado.\n2. Rode o seletor central para ir ao corte anterior ou seguinte. Prima para adicionar um marcador e rever esse ponto mais tarde.\n3. Rode o seletor direito para ampliar ou reduzir a linha de tempo. Prima para ver a linha de tempo completa. Há também teclas para definir os pontos de entrada e saída e saltar para o início ou o fim.\n\nTestado com o Jianying Pro 11.4.1 para Windows. Importe e selecione o perfil do D200X no Ulanzi Studio e clique na linha de tempo do Jianying Pro. As teclas têm legendas em chinês simplificado. Se alterou os atalhos predefinidos, confirme as atribuições."
+    ],
+    "es_ES": [
+      "Jianying Pro For D200X",
+      "Busca el fotograma exacto con el dial y divide el clip con una tecla.",
+      "¿Quieres acortar una pausa en una entrevista sin cortar la primera sílaba? Selecciona el clip con el ratón y usa la otra mano para encontrar el fotograma preciso.\n\nEste perfil reúne 24 acciones en una sola página con 15 teclas y tres diales. Prueba esta secuencia al editar entrevistas, tutoriales o vídeos cortos.\n\n1. Gira el dial izquierdo para avanzar o retroceder fotograma a fotograma. Púlsalo para reproducir o pausar. Cuando encuentres el punto de corte, pulsa CUT en el centro de la segunda fila para dividir el clip seleccionado.\n2. Gira el dial central para saltar al corte anterior o al siguiente. Púlsalo para añadir un marcador y volver a ese punto más tarde.\n3. Gira el dial derecho para ampliar o reducir la línea de tiempo. Púlsalo para verla completa. También hay teclas para fijar los puntos de entrada y salida o saltar al principio y al final.\n\nProbado con Jianying Pro 11.4.1 para Windows. Importa y selecciona el perfil del D200X en Ulanzi Studio y haz clic en la línea de tiempo de Jianying Pro. Las etiquetas están en chino simplificado. Si has cambiado los atajos predeterminados, comprueba las asignaciones."
+    ],
+    "ko_KR": [
+      "젠잉 프로 For D200X",
+      "다이얼로 한 프레임씩 이동하고 키 하나로 클립을 분할하세요.",
+      "인터뷰에서 첫 음절을 자르지 않고 말하기 직전의 공백만 줄이고 싶으신가요? 오른손으로 마우스를 잡고 클립을 선택한 채 왼손으로 정확한 편집 지점을 찾을 수 있습니다.\n\n이 프로필은 키 15개와 다이얼 3개로 총 24가지 동작을 한 페이지에서 실행합니다. 인터뷰, 튜토리얼, 숏폼 영상을 편집할 때 다음 순서로 사용해 보세요.\n\n1. 왼쪽 다이얼을 돌려 한 프레임씩 앞뒤로 이동하고 눌러 재생하거나 일시 정지합니다. 원하는 위치에서 두 번째 줄 가운데의 CUT 키를 누르면 선택한 클립이 분할됩니다.\n2. 가운데 다이얼을 돌리면 이전 또는 다음 편집 지점으로 이동합니다. 다시 확인할 위치에서는 다이얼을 눌러 마커를 추가하세요.\n3. 오른쪽 다이얼을 돌려 타임라인을 확대하거나 축소하고 눌러 전체를 표시합니다. 전용 키로 시작점과 종료점을 설정하거나 영상의 처음과 끝으로 이동할 수도 있습니다.\n\nWindows용 剪映专业版(Jianying Pro) 11.4.1에서 테스트했습니다. Ulanzi Studio에서 D200X용 프로필을 가져와 선택한 뒤 젠잉의 타임라인을 클릭하세요. 키 이름은 중국어 간체로 표시됩니다. 기본 단축키를 변경했다면 키 설정을 확인하세요."
+    ]
+  },
+  "subtitle": "Find the exact frame and split your clip",
+  "highlights": [
+    [
+      1,
+      "2_3",
+      "Jog frames"
+    ],
+    [
+      1,
+      "2_1",
+      "Split clip"
+    ],
+    [
+      1,
+      "4_3",
+      "Zoom timeline"
+    ]
+  ]
+}
